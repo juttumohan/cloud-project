@@ -1,31 +1,274 @@
-<div class="food-container">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FoodExpress</title>
 
-    <div class="food-card">
-        <img src="https://via.placeholder.com/200">
-        <h3>Burger</h3>
-        <p>₹150</p>
-        <button>Add to Cart</button>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+}
+
+/* Navbar */
+header {
+    background-color: #1e293b;
+    color: white;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #cbd5f5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* Hero Section */
+.hero {
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #e2e8f0;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 34px;
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+.hero p {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.hero button {
+    padding: 12px 25px;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Section spacing */
+section {
+    padding: 60px 50px;
+}
+
+/* Menu Section */
+.menu h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #1e293b;
+    font-size: 28px;
+}
+
+.food-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.food-card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-6px);
+}
+
+.food-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.food-card h3 {
+    margin: 12px 0;
+    color: #1e293b;
+}
+
+.food-card p {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.food-card button {
+    padding: 10px;
+    width: 100%;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Order Section */
+.order-container {
+    display: flex;
+    justify-content: center;
+}
+
+.order {
+    background: white;
+    width: 100%;
+    max-width: 600px;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.order h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.order button {
+    width: 100%;
+    padding: 12px;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+/* Footer */
+footer {
+    margin-top: 50px;
+    background-color: #1e293b;
+    color: #cbd5f5;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <h1>FoodExpress</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#order">Order</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+    <h2>Delicious Food Delivered to Your Door</h2>
+    <p>Order your favorite meals anytime</p>
+    <button>Order Now</button>
+</section>
+
+<!-- Menu -->
+<section class="menu" id="menu">
+    <h2>Our Menu</h2>
+
+    <div class="food-container">
+
+        <div class="food-card">
+            <img src="https://via.placeholder.com/200">
+            <h3>Burger</h3>
+            <p>₹150</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://via.placeholder.com/200">
+            <h3>Pizza</h3>
+            <p>₹250</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://via.placeholder.com/200">
+            <h3>Biryani</h3>
+            <p>₹200</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://via.placeholder.com/200">
+            <h3>Pasta</h3>
+            <p>₹180</p>
+            <button>Add to Cart</button>
+        </div>
+
     </div>
+</section>
 
-    <div class="food-card">
-        <img src="https://via.placeholder.com/200">
-        <h3>Pizza</h3>
-        <p>₹250</p>
-        <button>Add to Cart</button>
+<!-- Order -->
+<section id="order">
+    <div class="order-container">
+        <div class="order">
+            <h2>Place Your Order</h2>
+
+            <div class="form-group">
+                <input type="text" placeholder="Your Name">
+            </div>
+
+            <div class="form-group">
+                <input type="text" placeholder="Address">
+            </div>
+
+            <div class="form-group">
+                <textarea placeholder="Order Details"></textarea>
+            </div>
+
+            <button>Submit Order</button>
+        </div>
     </div>
+</section>
 
-    <div class="food-card">
-        <img src="https://via.placeholder.com/200">
-        <h3>Biryani</h3>
-        <p>₹200</p>
-        <button>Add to Cart</button>
-    </div>
+<!-- Footer -->
+<footer id="contact">
+    <p>© 2026 FoodExpress | Contact: 9876543210</p>
+</footer>
 
-    <div class="food-card">
-        <img src="https://via.placeholder.com/200">
-        <h3>Pasta</h3>
-        <p>₹180</p>
-        <button>Add to Cart</button>
-    </div>
-
-</div>
+</body>
+</html>
